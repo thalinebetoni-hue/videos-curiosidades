@@ -1,0 +1,75 @@
+{
+  "title": "Por que a cebola faz a gente chorar?",
+  "voice": "pm_alex", "speed": 1.05, "style": "hand",
+  "scenes": [
+    {"text": "Por que a cebola faz a gente chorar, se ela nem é triste?", "headline": "POR QUE A CEBOLA\nFAZ CHORAR?",
+     "visual": {"bg": "lilas", "els": [
+       {"p": "kid", "a": {"s": 1.3, "mood": "sad", "who": "girl"}, "x": 320, "y": 1000},
+       {"p": "drop", "a": {"s": 0.16, "mood": null, "face_on": false}, "x": 352, "y": 925, "anim": ["fade", "fall"], "d": 0.6},
+       {"p": "onion", "a": {"s": 1.2, "mood": "happy"}, "x": 790, "y": 1120, "d": 0.4}]}},
+    {"text": "A culpa não é do cheiro forte. É de um gás invisível.", "label": "um gás invisível",
+     "visual": {"bg": "verde", "ground": "none", "els": [
+       {"p": "onion", "a": {"s": 1.3, "mood": "happy_closed"}, "x": 400, "y": 1050},
+       {"p": "gas", "a": {"s": 1.2}, "x": 720, "y": 720, "anim": ["fade", "bob"], "d": 0.9}]}},
+    {"text": "Por dentro, a cebola é cheia de células, tipo bolinhas minúsculas.", "label": "milhões de células",
+     "visual": {"bg": "rosa", "ground": "none", "els": [
+       {"p": "onion", "a": {"s": 1.6, "half": true}, "x": 540, "y": 900},
+       {"p": "magnifier", "a": {"s": 0.8}, "x": 800, "y": 1180, "anim": ["slide_r", "bob"], "d": 0.7}]}},
+    {"text": "E elas guardam umas substâncias com enxofre, separadas de algumas enzimas.", "label": "enxofre + enzimas",
+     "visual": {"bg": "amarelo", "ground": "none", "els": [
+       {"p": "atom", "a": {"label": "S", "color": "#f2c14e", "s": 1.2}, "x": 300, "y": 850},
+       {"p": "atom", "a": {"label": "E", "color": "#8a7bc0", "s": 1.2}, "x": 780, "y": 850, "d": 0.6},
+       {"p": "bigtext", "a": {"s": 1.0, "text": "+", "color": "#ffffff"}, "x": 540, "y": 830, "anim": ["pop"], "d": 1.0}]}},
+    {"text": "Quando você corta a cebola, a faca rompe as células, e tudo se mistura.", "label": "a faca rompe tudo",
+     "visual": {"bg": "laranja", "els": [
+       {"p": "onion", "a": {"s": 1.2, "mood": "worried"}, "x": 420, "y": 1120},
+       {"p": "knife", "a": {"s": 1.2}, "x": 760, "y": 800, "anim": ["slide_r", "shake"], "rot": 30, "d": 0.4},
+       {"p": "particles", "a": {"s": 1.2, "color": "#efe3f3"}, "x": 540, "y": 1000, "anim": ["fade", "fall"], "d": 1.4}]}},
+    {"text": "Essa mistura forma um gás que sobe direto pro seu rosto.", "label": "o gás sobe",
+     "visual": {"bg": "verde", "els": [
+       {"p": "onion", "a": {"s": 1.0, "half": true}, "x": 540, "y": 1200},
+       {"p": "gas", "a": {"s": 0.9}, "x": 540, "y": 1020, "anim": ["fade", "move_to"], "to": [0, -330], "d": 0.3},
+       {"p": "kid", "a": {"s": 0.9, "mood": "wow", "who": "boy"}, "x": 860, "y": 1100, "d": 0.6}]}},
+    {"text": "Quando ele encosta nos seus olhos, os nervos sentem uma irritação.", "label": "olho irritado",
+     "visual": {"bg": "rosa", "ground": "none", "els": [
+       {"p": "eye", "a": {"s": 1.4, "tears": false}, "x": 540, "y": 900, "anim": ["pop", "shake"]},
+       {"p": "gas", "a": {"s": 0.7}, "x": 300, "y": 1180, "anim": ["fade", "move_to"], "to": [150, -150], "d": 0.5},
+       {"p": "exclaim", "a": {"s": 0.9}, "x": 820, "y": 640, "anim": ["stamp"], "d": 1.4}]}},
+    {"text": "E o corpo faz o que sabe fazer: solta lágrimas pra lavar o olho.", "label": "lágrimas pra limpar",
+     "visual": {"bg": "azul", "ground": "none", "els": [
+       {"p": "eye", "a": {"s": 1.4, "tears": true}, "x": 540, "y": 900, "anim": ["pop"]},
+       {"p": "drop", "a": {"s": 0.35}, "x": 380, "y": 1150, "anim": ["fade", "fall"], "d": 0.8},
+       {"p": "drop", "a": {"s": 0.3}, "x": 700, "y": 1150, "anim": ["fade", "fall"], "d": 1.2}]}},
+    {"text": "Ou seja: você não está triste. Seu olho só está se defendendo!", "label": "é só defesa!",
+     "visual": {"bg": "amarelo", "els": [
+       {"p": "kid", "a": {"s": 1.3, "mood": "happy", "who": "girl", "arms": "up"}, "x": 540, "y": 1000},
+       {"p": "check", "a": {"s": 1.0}, "x": 830, "y": 680, "anim": ["stamp"], "d": 1.2}]}},
+    {"text": "Curiosidade: os cientistas que descobriram a enzima que forma esse gás ganharam o IgNobel, o prêmio das pesquisas mais engraçadas.", "label": "prêmio ignobel 2013",
+     "visual": {"bg": "roxo", "ground": "none", "els": [
+       {"p": "trophy", "a": {"s": 1.4}, "x": 540, "y": 880, "anim": ["pop", "pulse"]},
+       {"p": "onion", "a": {"s": 0.7, "mood": "happy_closed"}, "x": 840, "y": 1170, "d": 0.6},
+       {"p": "star", "a": {"s": 0.7}, "x": 250, "y": 620, "anim": ["pop", "spin_slow"], "d": 0.9}]}},
+    {"text": "E dá pra evitar o choro? Dá pra diminuir bastante!", "label": "dicas!",
+     "visual": {"bg": "verde", "els": [
+       {"p": "kid", "a": {"s": 1.3, "mood": "wow", "who": "boy", "arms": "point"}, "x": 400, "y": 1000},
+       {"p": "bulb", "a": {"s": 0.9}, "x": 800, "y": 680, "anim": ["pop", "pulse"], "d": 0.5}]}},
+    {"text": "Dica um: deixa a cebola uns minutos na geladeira antes de cortar. O frio deixa o gás mais lento.", "label": "1. geladeira",
+     "visual": {"bg": "agua", "els": [
+       {"p": "fridge", "a": {"s": 1.4}, "x": 380, "y": 960},
+       {"p": "onion", "a": {"s": 0.8, "mood": "happy_closed"}, "x": 800, "y": 1180, "anim": ["pop", "bob"], "d": 0.6}]}},
+    {"text": "Dica dois: usa uma faca bem afiada. Ela rompe menos células.", "label": "2. faca afiada",
+     "visual": {"bg": "laranja", "els": [
+       {"p": "knife", "a": {"s": 1.4}, "x": 400, "y": 980, "anim": ["pop", "sway"]},
+       {"p": "star", "a": {"s": 0.6}, "x": 470, "y": 640, "anim": ["pop", "spin_slow"], "d": 0.6},
+       {"p": "check", "a": {"s": 1.0}, "x": 790, "y": 920, "anim": ["stamp"], "d": 1.4}]}},
+    {"text": "E dica três: corta a raiz por último, porque é ali que tem mais dessas substâncias.", "label": "3. raiz por último",
+     "visual": {"bg": "rosa", "els": [
+       {"p": "onion", "a": {"s": 1.5, "mood": "wow"}, "x": 540, "y": 1050},
+       {"p": "arrow_up", "a": {"s": 1.2, "color": "#d9534f"}, "x": 540, "y": 1290, "anim": ["pop", "bob"], "rot": 180, "d": 0.9}]}},
+    {"text": "Manda esse vídeo pra quem sempre chora cortando cebola!", "label": "manda pra quem chora!",
+     "visual": {"bg": "lilas", "ground": "none", "els": [
+       {"p": "phone", "a": {"s": 1.2}, "x": 620, "y": 880, "anim": ["pop", "sway"]},
+       {"p": "kid", "a": {"s": 1.15, "mood": "happy_closed", "who": "girl", "arms": "up"}, "x": 280, "y": 1060, "d": 0.3},
+       {"p": "onion", "a": {"s": 0.6, "mood": "happy"}, "x": 880, "y": 1200, "d": 0.6}]}}
+  ]
+}

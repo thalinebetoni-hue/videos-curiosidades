@@ -1,0 +1,69 @@
+{
+  "title": "Por que o gato sempre cai de pé?",
+  "voice": "pm_alex", "speed": 1.05, "style": "hand",
+  "scenes": [
+    {"text": "Por que o gato quase sempre cai de pé?", "headline": "POR QUE O GATO\nCAI DE PÉ?",
+     "visual": {"bg": "azul", "els": [
+       {"p": "cat", "a": {"s": 1.1, "mood": "wow", "pose": "spread"}, "x": 540, "y": 820, "anim": ["pop", "spin_tiny"]},
+       {"p": "kid", "a": {"s": 0.95, "mood": "wow", "who": "boy"}, "x": 200, "y": 1090, "d": 0.5}]}},
+    {"text": "Não é sorte. É um superpoder que já vem de fábrica.", "label": "um superpoder",
+     "visual": {"bg": "amarelo", "els": [
+       {"p": "cat", "a": {"s": 1.3, "mood": "happy_closed"}, "x": 540, "y": 1050},
+       {"p": "star", "a": {"s": 0.8}, "x": 260, "y": 700, "anim": ["pop", "spin_slow"], "d": 0.6},
+       {"p": "star", "a": {"s": 0.6}, "x": 820, "y": 640, "anim": ["pop", "spin_slow"], "d": 0.8}]}},
+    {"text": "Os cientistas chamam isso de reflexo de endireitamento.", "label": "reflexo de endireitamento",
+     "visual": {"bg": "roxo", "ground": "none", "els": [
+       {"p": "brain", "a": {"s": 1.2, "mood": "happy"}, "x": 540, "y": 900},
+       {"p": "bulb", "a": {"s": 0.7}, "x": 820, "y": 640, "anim": ["pop", "pulse"], "d": 0.7}]}},
+    {"text": "Ele aparece quando o filhote tem umas três semanas, e fica perfeito lá pelas sete.", "label": "aprende com 7 semanas",
+     "visual": {"bg": "rosa", "els": [
+       {"p": "cat", "a": {"s": 0.7, "mood": "happy", "color": "#d8d0c8"}, "x": 300, "y": 1150},
+       {"p": "badge", "a": {"text": "7 SEMANAS", "color": "#6b93c9", "s": 1.0, "font": 72}, "x": 700, "y": 760, "anim": ["stamp"], "d": 1.2}]}},
+    {"text": "Tudo começa no ouvido. Lá dentro tem um sistema de equilíbrio,", "label": "o segredo tá no ouvido",
+     "visual": {"bg": "laranja", "ground": "none", "els": [
+       {"p": "ear", "a": {"s": 1.6}, "x": 540, "y": 900},
+       {"p": "magnifier", "a": {"s": 0.7}, "x": 820, "y": 1190, "anim": ["slide_r", "bob"], "d": 0.8}]}},
+    {"text": "que avisa o cérebro do gato, em uma fração de segundo, qual lado é pra baixo.", "label": "onde é o chão?",
+     "visual": {"bg": "azul", "els": [
+       {"p": "cat", "a": {"s": 1.0, "mood": "wow", "pose": "spread"}, "x": 540, "y": 750, "anim": ["pop", "flip"], "rot": 180},
+       {"p": "arrow_up", "a": {"s": 1.4, "color": "#d9534f"}, "x": 540, "y": 1180, "anim": ["pop", "bob"], "rot": 180, "d": 0.6}]}},
+    {"text": "Aí ele gira primeiro a cabeça e as patas da frente,", "label": "1. gira a frente",
+     "visual": {"bg": "verde", "ground": "none", "els": [
+       {"p": "cat", "a": {"s": 1.1, "mood": "worried", "pose": "spread"}, "x": 540, "y": 900, "anim": ["pop", "flip"], "rot": 180}]}},
+    {"text": "e depois a parte de trás. Tudo isso no ar!", "label": "2. gira o resto",
+     "visual": {"bg": "verde", "els": [
+       {"p": "cat", "a": {"s": 1.1, "mood": "happy", "pose": "spread"}, "x": 540, "y": 900, "anim": ["pop", "spin_tiny"]},
+       {"p": "check", "a": {"s": 0.9}, "x": 840, "y": 640, "anim": ["stamp"], "d": 1.2}]}},
+    {"text": "Isso só é possível porque a coluna do gato é super flexível,", "label": "coluna flexível",
+     "visual": {"bg": "lilas", "els": [
+       {"p": "cat", "a": {"s": 1.3, "mood": "happy_closed"}, "x": 540, "y": 1050, "anim": ["pop", "squash"]}]}},
+    {"text": "e ele não tem a clavícula presa como a nossa. Por isso o corpo dobra de um jeito que a gente nem consegue.", "label": "sem clavícula presa",
+     "visual": {"bg": "amarelo", "els": [
+       {"p": "kid", "a": {"s": 1.15, "mood": "worried", "who": "boy", "arms": "up"}, "x": 300, "y": 1035},
+       {"p": "cat", "a": {"s": 1.0, "mood": "happy_closed", "pose": "spread"}, "x": 760, "y": 900, "anim": ["slide_r", "spin_tiny"], "d": 0.5}]}},
+    {"text": "E quando a queda é alta, ele ainda abre as patas, tipo um paraquedas.", "label": "modo paraquedas",
+     "visual": {"bg": "azul", "ground": "none", "els": [
+       {"p": "cloud", "a": {"s": 0.6, "mood": "happy"}, "x": 220, "y": 620, "anim": ["slide_l", "bob"]},
+       {"p": "cat", "a": {"s": 1.2, "mood": "wow", "pose": "spread"}, "x": 560, "y": 920, "anim": ["pop", "bob"], "d": 0.3},
+       {"p": "cloud", "a": {"s": 0.5, "mood": "happy_closed"}, "x": 860, "y": 1200, "anim": ["slide_r", "bob"], "d": 0.5}]}},
+    {"text": "Mas atenção: cair de pé não quer dizer que ele não se machuca!", "label": "atenção!",
+     "visual": {"bg": "rosa", "els": [
+       {"p": "cat", "a": {"s": 1.2, "mood": "sad"}, "x": 420, "y": 1070},
+       {"p": "exclaim", "a": {"s": 1.0}, "x": 800, "y": 700, "anim": ["stamp"], "d": 0.8}]}},
+    {"text": "Muitos gatos se machucam feio caindo de janelas e sacadas.", "label": "quedas machucam",
+     "visual": {"bg": "laranja", "ground": "none", "els": [
+       {"p": "building", "a": {"s": 0.9, "floors": 12}, "x": 360, "y": 1330, "anim": ["grow"]},
+       {"p": "cat", "a": {"s": 0.55, "mood": "worried"}, "x": 560, "y": 700, "anim": ["pop", "shake"], "d": 0.8},
+       {"p": "xmark", "a": {"s": 0.9}, "x": 830, "y": 1050, "anim": ["stamp"], "d": 1.4}]}},
+    {"text": "Então, se você tem gato e mora em apartamento, coloca tela de proteção nas janelas.", "label": "coloca tela!",
+     "visual": {"bg": "verde", "ground": "none", "els": [
+       {"p": "window", "a": {"s": 1.4}, "x": 540, "y": 880},
+       {"p": "cat", "a": {"s": 0.7, "mood": "happy_closed"}, "x": 540, "y": 1150, "d": 0.5},
+       {"p": "check", "a": {"s": 1.0}, "x": 860, "y": 620, "anim": ["stamp"], "d": 1.3}]}},
+    {"text": "Manda pra quem tem gato, e salva pra não esquecer!", "label": "manda pro dono de gato!",
+     "visual": {"bg": "lilas", "ground": "none", "els": [
+       {"p": "phone", "a": {"s": 1.2}, "x": 640, "y": 880, "anim": ["pop", "sway"]},
+       {"p": "cat", "a": {"s": 1.0, "mood": "happy_closed"}, "x": 290, "y": 1080, "d": 0.3},
+       {"p": "heart", "a": {"s": 0.6}, "x": 260, "y": 760, "anim": ["pop", "pulse"], "d": 0.8}]}}
+  ]
+}

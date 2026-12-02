@@ -1,0 +1,83 @@
+{
+  "title": "Por que o mel nunca estraga?",
+  "voice": "pm_alex", "speed": 1.08, "style": "hand",
+  "scenes": [
+    {"text": "Sabia que existe um alimento que praticamente nunca estraga?", "headline": "O ALIMENTO\nQUE NÃO ESTRAGA",
+     "visual": {"bg": "amarelo", "els": [
+       {"p": "kid", "a": {"s": 1.3, "mood": "wow", "who": "boy", "arms": "point"}, "x": 320, "y": 1000},
+       {"p": "honey", "a": {"s": 1.2, "mood": "happy"}, "x": 760, "y": 1100, "d": 0.5},
+       {"p": "question", "a": {"s": 0.9}, "x": 820, "y": 780, "anim": ["pop", "sway"], "d": 0.9}]}},
+    {"text": "Arqueólogos encontraram potes de mel dentro de tumbas no Egito.", "label": "tumbas do egito",
+     "visual": {"bg": "areia", "floor": "#e7c17d", "els": [
+       {"p": "sun", "a": {"s": 0.6, "mood": "happy"}, "x": 860, "y": 520, "anim": ["pop", "spin_slow"]},
+       {"p": "pyramid", "a": {"s": 1.5}, "x": 480, "y": 1105, "anim": ["pop"]},
+       {"p": "magnifier", "a": {"s": 0.9}, "x": 760, "y": 1060, "anim": ["slide_r", "bob"], "d": 0.8}]}},
+    {"text": "Com mais de três mil anos.", "label": "+3.000 anos",
+     "visual": {"bg": "roxo", "ground": "none", "els": [
+       {"p": "hourglass", "a": {"s": 1.4}, "x": 540, "y": 860, "anim": ["pop", "flip"]},
+       {"p": "badge", "a": {"text": "3.000 ANOS", "color": "#e3a04f", "s": 1.1, "font": 80}, "x": 540, "y": 1250, "anim": ["stamp"], "d": 0.5}]}},
+    {"text": "E o mel ainda estava bom pra comer!", "label": "ainda dava pra comer!",
+     "visual": {"bg": "laranja", "els": [
+       {"p": "honey", "a": {"s": 1.4, "mood": "happy_closed"}, "x": 400, "y": 1080},
+       {"p": "kid", "a": {"s": 1.15, "mood": "wow", "who": "girl"}, "x": 820, "y": 1035, "d": 0.3},
+       {"p": "check", "a": {"s": 1.2}, "x": 360, "y": 700, "anim": ["stamp"], "d": 0.8}]}},
+    {"text": "Mas como isso é possível?",
+     "visual": {"bg": "lilas", "els": [
+       {"p": "kid", "a": {"s": 1.4, "mood": "worried", "who": "boy"}, "x": 540, "y": 980},
+       {"p": "question", "a": {"s": 1.0}, "x": 300, "y": 640, "anim": ["pop", "sway"], "d": 0.3},
+       {"p": "question", "a": {"s": 0.7}, "x": 790, "y": 580, "anim": ["pop", "sway"], "d": 0.5}]}},
+    {"text": "O segredo começa na água. Ou melhor, na falta dela.", "label": "pouquíssima água",
+     "visual": {"bg": "azul", "els": [
+       {"p": "drop", "a": {"s": 1.3, "mood": "worried"}, "x": 380, "y": 1000},
+       {"p": "xmark", "a": {"s": 1.1}, "x": 560, "y": 760, "anim": ["stamp"], "d": 1.2},
+       {"p": "honey", "a": {"s": 1.0, "mood": "happy_closed"}, "x": 790, "y": 1140, "d": 0.6}]}},
+    {"text": "O mel tem tão pouca água, que as bactérias não conseguem sobreviver nele.", "label": "bactérias não sobrevivem",
+     "visual": {"bg": "verde", "ground": "grass", "els": [
+       {"p": "honey", "a": {"s": 1.5, "mood": "happy"}, "x": 360, "y": 1080},
+       {"p": "microbe", "a": {"s": 0.9, "mood": "sad"}, "x": 820, "y": 760, "anim": ["slide_r", "shake"], "d": 0.6},
+       {"p": "microbe", "a": {"s": 0.6, "mood": "worried", "color": "#ce93d8"}, "x": 800, "y": 1100, "anim": ["slide_r", "shake"], "d": 1.0}]}},
+    {"text": "Na verdade, o mel puxa a água de dentro delas.",
+     "visual": {"bg": "verde", "ground": "grass", "els": [
+       {"p": "honey", "a": {"s": 1.4, "mood": "happy_closed"}, "x": 330, "y": 1090},
+       {"p": "microbe", "a": {"s": 1.0, "mood": "worried"}, "x": 790, "y": 820, "anim": ["pop", "shake"]},
+       {"p": "drop", "a": {"s": 0.45, "mood": "wow"}, "x": 760, "y": 880, "anim": ["pop", "move_to"], "to": [-380, 140], "d": 0.4}]}},
+    {"text": "E elas simplesmente secam.", "label": "tchau, bactéria!",
+     "visual": {"bg": "rosa", "els": [
+       {"p": "microbe", "a": {"s": 1.4, "mood": "sad", "color": "#c5b58a"}, "x": 540, "y": 980, "anim": ["pop", "fall"]},
+       {"p": "particles", "a": {"s": 1.4, "color": "#c5b58a"}, "x": 540, "y": 1200, "anim": ["fade", "fall"], "d": 0.6}]}},
+    {"text": "Além disso, o mel é bem ácido.", "label": "ph perto de 4",
+     "visual": {"bg": "amarelo", "els": [
+       {"p": "honey", "a": {"s": 1.4, "mood": "wow"}, "x": 420, "y": 1080},
+       {"p": "badge", "a": {"text": "ÁCIDO!", "color": "#7aa860", "s": 1.1, "font": 80}, "x": 720, "y": 700, "anim": ["stamp"], "d": 0.5}]}},
+    {"text": "E as abelhas colocam nele uma enzima que produz um pouquinho de água oxigenada.", "label": "enzima das abelhas",
+     "visual": {"bg": "azul", "ground": "grass", "els": [
+       {"p": "bee", "a": {"s": 1.4, "mood": "happy"}, "x": 600, "y": 720, "anim": ["slide_r", "bob"]},
+       {"p": "honey", "a": {"s": 1.1, "mood": "happy_closed"}, "x": 330, "y": 1140, "d": 0.4},
+       {"p": "bubble", "a": {"s": 1.0, "text": "H2O2"}, "x": 760, "y": 1080, "anim": ["pop", "bob"], "d": 1.4}]}},
+    {"text": "É tipo um antisséptico natural.", "label": "antisséptico natural",
+     "visual": {"bg": "agua", "ground": "none", "els": [
+       {"p": "honey", "a": {"s": 1.6, "mood": "happy"}, "x": 540, "y": 960, "anim": ["pop", "pulse"]},
+       {"p": "star", "a": {"s": 0.9}, "x": 250, "y": 650, "anim": ["pop", "spin_slow"], "d": 0.4},
+       {"p": "star", "a": {"s": 0.6}, "x": 840, "y": 620, "anim": ["pop", "spin_slow"], "d": 0.6},
+       {"p": "check", "a": {"s": 1.0}, "x": 840, "y": 1200, "anim": ["stamp"], "d": 0.9}]}},
+    {"text": "E se ele ficar durinho e esbranquiçado, calma!", "label": "ficou durinho?",
+     "visual": {"bg": "lilas", "els": [
+       {"p": "honey", "a": {"s": 1.3, "mood": "worried", "crystals": true}, "x": 360, "y": 1100},
+       {"p": "kid", "a": {"s": 1.2, "mood": "worried", "who": "girl"}, "x": 800, "y": 1020, "anim": ["pop", "shake"], "d": 0.3}]}},
+    {"text": "Ele só cristalizou. É só esquentar em banho-maria que ele volta ao normal.", "label": "é só banho-maria",
+     "visual": {"bg": "laranja", "els": [
+       {"p": "honey", "a": {"s": 1.3, "mood": "happy", "crystals": true}, "x": 400, "y": 1100},
+       {"p": "thermometer", "a": {"s": 0.9, "level": 0.7}, "x": 790, "y": 1020, "d": 0.8},
+       {"p": "check", "a": {"s": 1.0}, "x": 380, "y": 680, "anim": ["stamp"], "d": 1.8}]}},
+    {"text": "Ah, e um aviso: bebê com menos de um ano não pode comer mel, tá?", "label": "bebê: só depois de 1 ano",
+     "visual": {"bg": "rosa", "els": [
+       {"p": "baby", "a": {"s": 1.3, "mood": "wow"}, "x": 420, "y": 1050},
+       {"p": "xmark", "a": {"s": 1.0}, "x": 800, "y": 760, "anim": ["stamp"], "d": 0.9},
+       {"p": "honey", "a": {"s": 0.8, "mood": null}, "x": 800, "y": 1150, "d": 0.6}]}},
+    {"text": "Manda pra aquele amigo que tem um pote de mel esquecido no armário.", "label": "manda pro amigo!",
+     "visual": {"bg": "rosa", "ground": "none", "els": [
+       {"p": "phone", "a": {"s": 1.2}, "x": 600, "y": 900, "anim": ["pop", "sway"]},
+       {"p": "kid", "a": {"s": 1.15, "mood": "happy_closed", "who": "girl", "arms": "up"}, "x": 280, "y": 1060, "d": 0.3},
+       {"p": "honey", "a": {"s": 0.6, "mood": "happy"}, "x": 860, "y": 1180, "d": 0.6}]}}
+  ]
+}

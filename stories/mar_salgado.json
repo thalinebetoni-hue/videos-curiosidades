@@ -1,0 +1,23 @@
+{
+  "title": "Por que o mar é salgado?",
+  "voice": "pm_alex",
+  "style": "hand",
+  "speed": 1.12,
+  "scenes": [
+    {"text": "Se a água da chuva é doce... por que o mar é salgado?", "visual": "hook_sea", "headline": "POR QUE O MAR\nÉ SALGADO?"},
+    {"text": "A culpa é das pedras.", "visual": "rock_guilty", "label": "a culpa é das pedras!"},
+    {"text": "A água da chuva é levemente ácida.", "visual": "acid_rain", "label": "chuva levemente ácida"},
+    {"text": "E quando ela cai, vai desgastando as rochas, bem devagarinho.", "visual": "rock_erode"},
+    {"text": "Isso solta minerais, como o sódio e o cloro.", "visual": "minerals", "label": "sódio + cloro = sal"},
+    {"text": "Os rios carregam tudo isso até o mar.", "visual": "river"},
+    {"text": "Só que no rio é tão pouquinho, que você nem sente o gosto.", "visual": "glass_ok", "label": "quase nada de sal"},
+    {"text": "Aí entra o sol.", "visual": "sun"},
+    {"text": "Ele evapora a água do mar... mas o sal não evapora.", "visual": "evaporate", "label": "o sal não evapora!"},
+    {"text": "O sal fica pra trás.", "visual": "salt_left"},
+    {"text": "E isso se repete há bilhões de anos.", "visual": "years", "label": "bilhões de anos"},
+    {"text": "Hoje, cada litro de água do mar tem uns trinta e cinco gramas de sal.", "visual": "bottle", "label": "1 litro = 35g de sal"},
+    {"text": "Se desse pra tirar todo esse sal e espalhar nos continentes...", "visual": "earth"},
+    {"text": "ia formar uma camada de mais de cento e cinquenta metros. Da altura de um prédio de quarenta andares!", "visual": "building", "label": "40 andares de sal!"},
+    {"text": "Manda pra aquele amigo que acha que sabe tudo.", "visual": "outro", "label": "manda pro amigo sabichão"}
+  ]
+}

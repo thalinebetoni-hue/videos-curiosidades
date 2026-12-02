@@ -1,0 +1,71 @@
+{
+  "title": "Por que o bocejo é contagioso?",
+  "voice": "pm_alex", "speed": 1.08, "style": "hand",
+  "scenes": [
+    {"text": "Você bocejou só de ler esse título?", "headline": "BOCEJO É\nCONTAGIOSO?",
+     "visual": {"bg": "lilas", "els": [
+       {"p": "kid", "a": {"s": 1.45, "mood": "yawn", "who": "boy"}, "x": 540, "y": 960, "anim": ["pop", "squash"]},
+       {"p": "zzz", "a": {"s": 1.0}, "x": 800, "y": 700, "anim": ["fade", "bob"], "d": 0.6}]}},
+    {"text": "Pois é. O bocejo é uma das coisas mais contagiosas que existem.", "label": "super contagioso",
+     "visual": {"bg": "azul", "els": [
+       {"p": "kid", "a": {"s": 1.15, "mood": "yawn", "who": "boy"}, "x": 290, "y": 1040},
+       {"p": "kid", "a": {"s": 1.15, "mood": "neutral", "who": "girl", "shirt": "#f7f2ea"}, "x": 790, "y": 1040, "d": 0.2},
+       {"p": "kid", "a": {"s": 1.15, "mood": "yawn", "who": "girl", "shirt": "#f7f2ea"}, "x": 790, "y": 1040, "anim": ["fade"], "d": 1.6, "z": 1}]}},
+    {"text": "E até hoje, os cientistas não têm certeza de por que a gente boceja.", "label": "mistério da ciência",
+     "visual": {"bg": "roxo", "ground": "none", "els": [
+       {"p": "brain", "a": {"s": 1.4, "mood": "worried"}, "x": 540, "y": 920},
+       {"p": "magnifier", "a": {"s": 0.8}, "x": 820, "y": 1160, "anim": ["slide_r", "bob"], "d": 0.6},
+       {"p": "question", "a": {"s": 0.9}, "x": 250, "y": 620, "anim": ["pop", "sway"], "d": 1.0}]}},
+    {"text": "Mas uma das teorias mais famosas é bem curiosa:",
+     "visual": {"bg": "amarelo", "els": [
+       {"p": "kid", "a": {"s": 1.35, "mood": "wow", "who": "girl", "arms": "point"}, "x": 420, "y": 990},
+       {"p": "bulb", "a": {"s": 1.0}, "x": 800, "y": 640, "anim": ["pop", "pulse"], "d": 0.5}]}},
+    {"text": "o bocejo serviria pra esfriar o cérebro.", "label": "resfriar o cérebro",
+     "visual": {"bg": "agua", "ground": "none", "els": [
+       {"p": "brain", "a": {"s": 1.3, "mood": "happy_closed", "color": "#a9d3f0"}, "x": 440, "y": 920},
+       {"p": "thermometer", "a": {"s": 0.85, "level": 0.25, "color": "#6b93c9"}, "x": 850, "y": 960, "d": 0.6}]}},
+    {"text": "Quando você boceja, puxa uma grande quantidade de ar,",
+     "visual": {"bg": "azul", "els": [
+       {"p": "kid", "a": {"s": 1.4, "mood": "yawn", "who": "boy"}, "x": 600, "y": 980, "anim": ["pop", "squash"]},
+       {"p": "cloud", "a": {"s": 0.55, "mood": "happy"}, "x": 250, "y": 700, "anim": ["slide_l", "bob"], "d": 0.3}]}},
+    {"text": "o sangue circula mais rápido na cabeça, e leva embora um pouco do calor.", "label": "menos calor",
+     "visual": {"bg": "rosa", "ground": "none", "els": [
+       {"p": "brain", "a": {"s": 1.3, "mood": "happy"}, "x": 480, "y": 900, "anim": ["pop", "pulse"]},
+       {"p": "heart", "a": {"s": 0.8}, "x": 830, "y": 680, "anim": ["pop", "pulse"], "d": 0.4},
+       {"p": "thermometer", "a": {"s": 0.7, "level": 0.3, "color": "#6b93c9"}, "x": 850, "y": 1130, "d": 1.4}]}},
+    {"text": "Por isso a gente boceja mais quando está cansado ou com sono.", "label": "cansaço = bocejo",
+     "visual": {"bg": "noite", "els": [
+       {"p": "moon", "a": {"s": 0.8}, "x": 830, "y": 560, "anim": ["pop", "bob"]},
+       {"p": "bed", "a": {"s": 1.2}, "x": 680, "y": 1205, "anim": ["pop"], "d": 0.2},
+       {"p": "kid", "a": {"s": 1.0, "mood": "yawn", "who": "girl"}, "x": 210, "y": 1075, "d": 0.5},
+       {"p": "zzz", "a": {"s": 0.8}, "x": 320, "y": 760, "anim": ["fade", "bob"], "d": 1.0}]}},
+    {"text": "E o contágio? A explicação mais aceita é a empatia.", "label": "empatia",
+     "visual": {"bg": "laranja", "els": [
+       {"p": "kid", "a": {"s": 1.15, "mood": "happy_closed", "who": "boy"}, "x": 300, "y": 1040},
+       {"p": "kid", "a": {"s": 1.15, "mood": "happy_closed", "who": "girl", "shirt": "#f7f2ea"}, "x": 780, "y": 1040, "d": 0.2},
+       {"p": "heart", "a": {"s": 1.0}, "x": 540, "y": 640, "anim": ["pop", "pulse"], "d": 0.9}]}},
+    {"text": "Estudos mostram que a gente pega bocejo muito mais fácil de amigos e da família do que de estranhos.", "label": "amigos e família",
+     "visual": {"bg": "verde", "ground": "grass", "els": [
+       {"p": "kid", "a": {"s": 1.05, "mood": "yawn", "who": "boy"}, "x": 230, "y": 1060},
+       {"p": "kid", "a": {"s": 1.05, "mood": "yawn", "who": "girl", "shirt": "#f7f2ea"}, "x": 520, "y": 1060, "d": 0.6},
+       {"p": "kid", "a": {"s": 1.05, "mood": "neutral", "who": "boy", "shirt": "#b0b8c4", "pants": "#555"}, "x": 860, "y": 1060, "d": 1.4},
+       {"p": "question", "a": {"s": 0.6}, "x": 900, "y": 700, "anim": ["pop", "sway"], "d": 2.0}]}},
+    {"text": "E não são só os humanos: cachorros também pegam bocejo dos donos!", "label": "até cachorro!",
+     "visual": {"bg": "azul", "ground": "grass", "els": [
+       {"p": "kid", "a": {"s": 1.2, "mood": "yawn", "who": "girl"}, "x": 300, "y": 1020},
+       {"p": "dog", "a": {"s": 1.1, "mood": "yawn"}, "x": 780, "y": 1110, "anim": ["slide_r", "bob"], "d": 0.9}]}},
+    {"text": "Até os bebês bocejam, ainda dentro da barriga da mãe.", "label": "ainda na barriga",
+     "visual": {"bg": "rosa", "ground": "none", "els": [
+       {"p": "baby", "a": {"s": 1.6, "mood": "yawn"}, "x": 540, "y": 950, "anim": ["pop", "squash"]},
+       {"p": "heart", "a": {"s": 0.6}, "x": 820, "y": 650, "anim": ["pop", "pulse"], "d": 0.6},
+       {"p": "heart", "a": {"s": 0.45}, "x": 260, "y": 700, "anim": ["pop", "pulse"], "d": 0.8}]}},
+    {"text": "Mas eles só começam a pegar o bocejo dos outros lá pelos quatro ou cinco anos.", "label": "contágio: 4 a 5 anos",
+     "visual": {"bg": "amarelo", "els": [
+       {"p": "kid", "a": {"s": 1.0, "mood": "happy", "who": "boy", "arms": "up"}, "x": 340, "y": 1075},
+       {"p": "badge", "a": {"text": "4 ANOS", "color": "#6b93c9", "s": 1.1, "font": 80}, "x": 740, "y": 760, "anim": ["stamp"], "d": 0.8}]}},
+    {"text": "Agora me conta nos comentários: quantas vezes você bocejou vendo esse vídeo?", "label": "comenta aí!",
+     "visual": {"bg": "lilas", "els": [
+       {"p": "kid", "a": {"s": 1.35, "mood": "yawn", "who": "boy"}, "x": 360, "y": 990, "anim": ["pop", "squash"]},
+       {"p": "bubble", "a": {"s": 1.2, "text": "3 VEZES?"}, "x": 760, "y": 640, "anim": ["pop", "bob"], "d": 0.8}]}}
+  ]
+}

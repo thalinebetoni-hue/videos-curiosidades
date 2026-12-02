@@ -1,0 +1,66 @@
+{
+  "title": "Por que a gente tem soluço?",
+  "voice": "pm_alex", "speed": 1.05, "style": "hand",
+  "scenes": [
+    {"text": "Por que a gente tem soluço? E por que ele faz esse barulho de hic?", "headline": "POR QUE A GENTE\nTEM SOLUÇO?",
+     "visual": {"bg": "lilas", "els": [
+       {"p": "kid", "a": {"s": 1.35, "mood": "wow", "who": "boy"}, "x": 420, "y": 990, "anim": ["pop", "shake"]},
+       {"p": "bubble", "a": {"s": 1.2, "text": "HIC!"}, "x": 790, "y": 650, "anim": ["stamp", "bob"], "d": 0.8}]}},
+    {"text": "Tudo começa num músculo que fica embaixo dos pulmões: o diafragma.", "label": "o diafragma",
+     "visual": {"bg": "rosa", "ground": "none", "els": [
+       {"p": "lungs", "a": {"s": 1.4, "mood": "happy"}, "x": 540, "y": 880},
+       {"p": "arrow_up", "a": {"s": 1.0, "color": "#d9534f"}, "x": 860, "y": 1180, "anim": ["pop", "bob"], "d": 1.2}]}},
+    {"text": "É ele que puxa o ar pra dentro toda vez que você respira.", "label": "ele faz você respirar",
+     "visual": {"bg": "azul", "ground": "none", "els": [
+       {"p": "lungs", "a": {"s": 1.3, "mood": "happy_closed"}, "x": 540, "y": 900, "anim": ["pop", "pulse"]},
+       {"p": "cloud", "a": {"s": 0.5, "mood": "happy"}, "x": 220, "y": 600, "anim": ["slide_l", "bob"], "d": 0.6}]}},
+    {"text": "Só que às vezes ele se irrita, e dá uma contração do nada, tipo um tremelique.", "label": "uma contração do nada",
+     "visual": {"bg": "laranja", "ground": "none", "els": [
+       {"p": "lungs", "a": {"s": 1.3, "mood": "worried"}, "x": 540, "y": 900, "anim": ["pop", "shake"]},
+       {"p": "exclaim", "a": {"s": 0.9}, "x": 840, "y": 620, "anim": ["stamp"], "d": 1.2}]}},
+    {"text": "Você puxa o ar de repente, e as cordas vocais se fecham rapidinho.", "label": "as cordas vocais fecham",
+     "visual": {"bg": "verde", "els": [
+       {"p": "kid", "a": {"s": 1.35, "mood": "wow", "who": "girl"}, "x": 400, "y": 990, "anim": ["pop", "squash"]},
+       {"p": "xmark", "a": {"s": 0.9}, "x": 810, "y": 760, "anim": ["stamp"], "d": 1.3}]}},
+    {"text": "O ar bate nelas, e pronto: sai o famoso hic!", "label": "hic!",
+     "visual": {"bg": "amarelo", "els": [
+       {"p": "kid", "a": {"s": 1.35, "mood": "wow", "who": "girl"}, "x": 400, "y": 990, "anim": ["pop", "shake"]},
+       {"p": "bigtext", "a": {"s": 1.3, "text": "HIC!", "color": "#d9776b"}, "x": 780, "y": 720, "anim": ["stamp", "pulse"], "d": 0.9}]}},
+    {"text": "E o que irrita o diafragma? Comer muito rápido, tomar refrigerante,", "label": "comer rápido, refri...",
+     "visual": {"bg": "laranja", "els": [
+       {"p": "kid", "a": {"s": 1.2, "mood": "happy", "who": "boy"}, "x": 300, "y": 1025},
+       {"p": "bottle", "a": {"s": 0.9}, "x": 760, "y": 1060, "anim": ["slide_r", "sway"], "d": 0.9}]}},
+    {"text": "rir demais, ou até ficar nervoso.", "label": "rir e ficar nervoso",
+     "visual": {"bg": "rosa", "els": [
+       {"p": "kid", "a": {"s": 1.15, "mood": "laugh", "who": "boy"}, "x": 290, "y": 1035, "anim": ["pop", "squash"]},
+       {"p": "kid", "a": {"s": 1.15, "mood": "worried", "who": "girl"}, "x": 790, "y": 1035, "anim": ["pop", "shake"], "d": 1.0}]}},
+    {"text": "Curiosidade: até os bebês têm soluço, ainda dentro da barriga da mãe.", "label": "bebês também!",
+     "visual": {"bg": "lilas", "ground": "none", "els": [
+       {"p": "baby", "a": {"s": 1.5, "mood": "wow"}, "x": 540, "y": 950, "anim": ["pop", "shake"]},
+       {"p": "bubble", "a": {"s": 0.9, "text": "HIC!"}, "x": 820, "y": 640, "anim": ["pop", "bob"], "d": 0.8}]}},
+    {"text": "E tem gente que teve soluço por anos! Um americano chamado Charles Osborne", "label": "recorde mundial",
+     "visual": {"bg": "roxo", "ground": "none", "els": [
+       {"p": "trophy", "a": {"s": 1.3}, "x": 540, "y": 880, "anim": ["pop", "pulse"]},
+       {"p": "star", "a": {"s": 0.7}, "x": 250, "y": 640, "anim": ["pop", "spin_slow"], "d": 0.6}]}},
+    {"text": "soluçou por sessenta e oito anos seguidos. É o recorde mundial!", "label": "68 anos de soluço",
+     "visual": {"bg": "roxo", "ground": "none", "els": [
+       {"p": "hourglass", "a": {"s": 1.3}, "x": 540, "y": 860, "anim": ["pop", "flip"]},
+       {"p": "badge", "a": {"text": "68 ANOS", "color": "#d9776b", "s": 1.1, "font": 80}, "x": 540, "y": 1240, "anim": ["stamp"], "d": 0.9}]}},
+    {"text": "E prender a respiração ou beber água gelada funciona? A ciência não tem certeza,", "label": "funciona mesmo?",
+     "visual": {"bg": "agua", "els": [
+       {"p": "glass", "a": {"s": 1.2}, "x": 360, "y": 1110},
+       {"p": "question", "a": {"s": 1.0}, "x": 760, "y": 760, "anim": ["pop", "sway"], "d": 0.8}]}},
+    {"text": "mas essas dicas ajudam a acalmar o diafragma, e muita gente jura que dão certo.", "label": "vale tentar",
+     "visual": {"bg": "verde", "els": [
+       {"p": "kid", "a": {"s": 1.3, "mood": "happy_closed", "who": "girl"}, "x": 420, "y": 1000},
+       {"p": "check", "a": {"s": 1.0}, "x": 810, "y": 720, "anim": ["stamp"], "d": 1.2}]}},
+    {"text": "Só se ligue: se o soluço durar mais de dois dias, vale procurar um médico.", "label": "mais de 2 dias? médico!",
+     "visual": {"bg": "rosa", "els": [
+       {"p": "clock", "a": {"s": 1.1, "h": 10, "m": 10}, "x": 360, "y": 900},
+       {"p": "exclaim", "a": {"s": 1.0}, "x": 790, "y": 900, "anim": ["stamp"], "d": 1.0}]}},
+    {"text": "Comenta aí: qual é a sua técnica infalível pra parar o soluço?", "label": "comenta aí!",
+     "visual": {"bg": "lilas", "els": [
+       {"p": "kid", "a": {"s": 1.35, "mood": "happy", "who": "boy", "arms": "point"}, "x": 380, "y": 990},
+       {"p": "bubble", "a": {"s": 1.1, "text": "SUA DICA?"}, "x": 770, "y": 640, "anim": ["pop", "bob"], "d": 0.8}]}}
+  ]
+}

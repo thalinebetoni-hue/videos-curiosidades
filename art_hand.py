@@ -5,7 +5,7 @@ SKIN = "#f6c9a3"
 
 def eyes(cx, cy, s, mood):
     e = ""
-    if mood in ("happy_closed", "love"):
+    if mood in ("happy_closed", "love", "laugh"):
         for sx in (-1, 1):
             e += f'<path d="M {cx+sx*22*s-9*s},{cy+3*s} q {9*s},{-10*s} {18*s},0" stroke="{INK}" stroke-width="{4.5*s}" fill="none" stroke-linecap="round"/>'
     else:
@@ -23,6 +23,9 @@ def mouth(cx, cy, s, mood):
         return f'<path d="M {cx-13*s},{cy+6*s} q {6*s},{-9*s} {13*s},{-3*s} q {7*s},{-6*s} {13*s},{3*s}" stroke="{INK}" stroke-width="{4.5*s}" fill="none" stroke-linecap="round"/>'
     if mood == "wow":
         return f'<ellipse cx="{cx}" cy="{cy+3*s}" rx="{7*s}" ry="{9*s}" fill="{INK}"/>'
+    if mood == "laugh":
+        return (f'<path d="M {cx-18*s},{cy-4*s} Q {cx},{cy+28*s} {cx+18*s},{cy-4*s} Z" fill="{INK}"/>'
+                f'<path d="M {cx-8*s},{cy+10*s} Q {cx},{cy+16*s} {cx+8*s},{cy+10*s}" stroke="#d9776b" stroke-width="{5*s}" fill="none"/>')
     return f'<path d="M {cx-9*s},{cy} L {cx+9*s},{cy}" stroke="{INK}" stroke-width="{4.5*s}" stroke-linecap="round"/>'
 
 def kid(s=1.0, mood="happy", hair="boy", shirt="#ffffff", pants="#4f7cc0", arms="down", prop=""):
@@ -405,3 +408,71 @@ def trophy(s=1.0):
             f'<rect x="{-20*s}" y="{40*s}" width="{40*s}" height="{60*s}" fill="#e3a04f" {o}/>'
             f'<rect x="{-80*s}" y="{100*s}" width="{160*s}" height="{50*s}" rx="{10*s}" fill="#8d5a3b" {o}/>'
             f'<ellipse cx="{-45*s}" cy="{-90*s}" rx="{14*s}" ry="{35*s}" fill="#fff" opacity="0.5"/>')
+
+
+def lungs(s=1.0, mood="happy", diaphragm="#d9776b"):
+    o = _o(s)
+    g = f'<path d="M 0,{-200*s} L 0,{-90*s} M 0,{-90*s} Q {-30*s},{-60*s} {-55*s},{-50*s} M 0,{-90*s} Q {30*s},{-60*s} {55*s},{-50*s}" {_o(s,16)} fill="none"/>'
+    g += f'<path d="M 0,{-200*s} L 0,{-90*s}" stroke="#f4c6cf" stroke-width="{8*s}"/>'
+    for sx in (-1, 1):
+        g += (f'<path d="M {sx*30*s},{-110*s} Q {sx*170*s},{-170*s} {sx*175*s},{20*s} Q {sx*175*s},{110*s} {sx*90*s},{110*s} '
+              f'Q {sx*30*s},{110*s} {sx*30*s},{40*s} Z" fill="#f4a6b7" {o}/>')
+    g += f'<path d="M {-210*s},{160*s} Q 0,{60*s} {210*s},{160*s}" stroke="{INK}" stroke-width="{34*s}" fill="none" stroke-linecap="round"/>'
+    g += f'<path d="M {-210*s},{160*s} Q 0,{60*s} {210*s},{160*s}" stroke="{diaphragm}" stroke-width="{22*s}" fill="none" stroke-linecap="round"/>'
+    if mood:
+        g += eyes(0, 0, s * 1.2, mood) + mouth(0, 35 * s, s * 1.1, mood)
+    return g
+
+
+def feather(s=1.0):
+    o = _o(s, 5)
+    g = f'<path d="M 0,{-200*s} Q {110*s},{-90*s} {30*s},{150*s} Q {-90*s},{-40*s} 0,{-200*s} Z" fill="#a9d3f0" {o}/>'
+    for i in range(7):
+        y = -150 + i * 40
+        g += f'<path d="M {10*s},{y*s} l {50*s},{-25*s} M {10*s},{y*s} l {-45*s},{-25*s}" stroke="{INK}" stroke-width="{3*s}" opacity="0.6"/>'
+    g += f'<path d="M {5*s},{-200*s} Q {25*s},0 {-5*s},{230*s}" {_o(s,6)} fill="none"/>'
+    return g
+
+
+def kernel(s=1.0, mood="happy"):
+    o = _o(s)
+    g = (f'<path d="M 0,{-140*s} Q {110*s},{-120*s} {100*s},{20*s} Q {90*s},{130*s} 0,{140*s} Q {-90*s},{130*s} {-100*s},{20*s} Q {-110*s},{-120*s} 0,{-140*s} Z" fill="#f2b33d" {o}/>'
+         f'<path d="M {-45*s},{110*s} Q 0,{160*s} {45*s},{110*s} Q {20*s},{60*s} 0,{60*s} Q {-20*s},{60*s} {-45*s},{110*s} Z" fill="#fbe9c6" {_o(s,4)}/>'
+         f'<ellipse cx="{-45*s}" cy="{-50*s}" rx="{15*s}" ry="{40*s}" fill="#fff" opacity="0.4"/>')
+    if mood:
+        g += eyes(0, -30 * s, s * 1.2, mood) + mouth(0, 5 * s, s * 1.1, mood)
+    return g
+
+
+def popcorn(s=1.0, mood="happy"):
+    o = _o(s)
+    g = ""
+    for x, y, r in ((-70, -30, 70), (60, -50, 75), (0, -110, 70), (-50, 60, 65), (65, 50, 65), (0, 10, 75)):
+        g += f'<circle cx="{x*s}" cy="{y*s}" r="{r*s}" fill="#fff8e6" {o}/>'
+    for x, y, r in ((-70, -30, 70), (60, -50, 75), (0, -110, 70), (-50, 60, 65), (65, 50, 65), (0, 10, 75)):
+        g += f'<circle cx="{x*s}" cy="{y*s}" r="{(r-6)*s}" fill="#fff8e6"/>'
+    g += f'<path d="M {-30*s},{95*s} Q 0,{140*s} {30*s},{95*s} L {15*s},{75*s} L {-15*s},{75*s} Z" fill="#f2b33d" {_o(s,4)}/>'
+    if mood:
+        g += eyes(0, -10 * s, s * 1.2, mood) + mouth(0, 25 * s, s * 1.1, mood)
+    return g
+
+
+def pot(s=1.0):
+    o = _o(s)
+    return (f'<path d="M {-200*s},{-60*s} L {200*s},{-60*s} L {175*s},{110*s} Q {170*s},{140*s} {140*s},{140*s} L {-140*s},{140*s} Q {-170*s},{140*s} {-175*s},{110*s} Z" fill="#9aa6b2" {o}/>'
+            f'<rect x="{-215*s}" y="{-80*s}" width="{430*s}" height="{36*s}" rx="{14*s}" fill="#b8c2cc" {o}/>'
+            f'<path d="M {-215*s},{-40*s} Q {-280*s},{-40*s} {-280*s},{0} M {215*s},{-40*s} Q {280*s},{-40*s} {280*s},{0}" {_o(s,16)} fill="none"/>'
+            f'<path d="M {-150*s},{-20*s} L {-140*s},{100*s}" stroke="#fff" stroke-width="{12*s}" opacity="0.5" stroke-linecap="round"/>'
+            + "".join(f'<path d="M {x*s},{200*s} q {-20*s},{-30*s} 0,{-50*s} q {20*s},{-20*s} 0,{-45*s}" stroke="#e3a04f" stroke-width="{12*s}" fill="none" stroke-linecap="round" opacity="0.9" transform="translate(0,{60*s})"/>' for x in (-100, 0, 100)))
+
+
+def mouse(s=1.0, mood="laugh"):
+    o = _o(s)
+    g = (f'<path d="M {110*s},{60*s} Q {220*s},{80*s} {230*s},{-20*s}" {_o(s,8)} fill="none"/>'
+         f'<ellipse cx="{20*s}" cy="{40*s}" rx="{110*s}" ry="{75*s}" fill="#c9c3bc" {o}/>'
+         f'<circle cx="{-80*s}" cy="{-70*s}" r="{50*s}" fill="#c9c3bc" {o}/><circle cx="{-80*s}" cy="{-70*s}" r="{28*s}" fill="#f4a6b7"/>'
+         f'<circle cx="{40*s}" cy="{-85*s}" r="{50*s}" fill="#c9c3bc" {o}/><circle cx="{40*s}" cy="{-85*s}" r="{28*s}" fill="#f4a6b7"/>'
+         f'<ellipse cx="{-30*s}" cy="{-10*s}" rx="{95*s}" ry="{80*s}" fill="#c9c3bc" {o}/>'
+         f'<circle cx="{-120*s}" cy="{5*s}" r="{14*s}" fill="#d9776b" {_o(s,3)}/>')
+    g += eyes(-30 * s, -25 * s, s * 1.1, mood) + mouth(-30 * s, 20 * s, s * 1.0, mood)
+    return g

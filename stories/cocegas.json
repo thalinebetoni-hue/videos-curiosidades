@@ -1,0 +1,64 @@
+{
+  "title": "Por que a gente não consegue fazer cócegas em si mesmo?",
+  "voice": "pm_alex", "speed": 1.05, "style": "hand",
+  "scenes": [
+    {"text": "Tenta fazer cócegas em você mesmo. Não funciona, né?", "headline": "CÓCEGAS EM\nSI MESMO?",
+     "visual": {"bg": "amarelo", "els": [
+       {"p": "kid", "a": {"s": 1.35, "mood": "neutral", "who": "girl"}, "x": 420, "y": 990},
+       {"p": "feather", "a": {"s": 0.8}, "x": 780, "y": 900, "anim": ["slide_r", "sway"], "d": 0.6}]}},
+    {"text": "Mas se outra pessoa fizer, você já começa a rir antes mesmo de ela encostar.", "label": "com os outros funciona",
+     "visual": {"bg": "rosa", "els": [
+       {"p": "kid", "a": {"s": 1.2, "mood": "laugh", "who": "girl"}, "x": 300, "y": 1025, "anim": ["pop", "squash"]},
+       {"p": "kid", "a": {"s": 1.2, "mood": "happy", "who": "boy", "arms": "point"}, "x": 790, "y": 1025, "d": 0.4}]}},
+    {"text": "A explicação está no seu cérebro, mais especificamente no cerebelo.", "label": "o cerebelo",
+     "visual": {"bg": "roxo", "ground": "none", "els": [
+       {"p": "brain", "a": {"s": 1.4, "mood": "happy"}, "x": 540, "y": 900},
+       {"p": "magnifier", "a": {"s": 0.8}, "x": 830, "y": 1180, "anim": ["slide_r", "bob"], "d": 0.8}]}},
+    {"text": "Ele funciona como um previsor. Toda vez que você vai se mexer,", "label": "o cérebro adivinha",
+     "visual": {"bg": "lilas", "ground": "none", "els": [
+       {"p": "brain", "a": {"s": 1.2, "mood": "happy_closed"}, "x": 460, "y": 880},
+       {"p": "bulb", "a": {"s": 0.8}, "x": 830, "y": 640, "anim": ["pop", "pulse"], "d": 0.6}]}},
+    {"text": "ele já calcula exatamente o que você vai sentir.", "label": "ele já sabe",
+     "visual": {"bg": "azul", "ground": "none", "els": [
+       {"p": "brain", "a": {"s": 1.2, "mood": "happy"}, "x": 540, "y": 880},
+       {"p": "check", "a": {"s": 1.0}, "x": 830, "y": 640, "anim": ["stamp"], "d": 0.9}]}},
+    {"text": "Aí, quando o toque é seu, o cérebro diminui a sensação. Ele pensa: isso aqui não é perigo, sou eu mesmo.", "label": "sou eu mesmo!",
+     "visual": {"bg": "verde", "els": [
+       {"p": "kid", "a": {"s": 1.35, "mood": "neutral", "who": "boy"}, "x": 380, "y": 990},
+       {"p": "bubble", "a": {"s": 1.0, "text": "SOU EU"}, "x": 780, "y": 650, "anim": ["pop", "bob"], "d": 1.4}]}},
+    {"text": "Já o toque de outra pessoa é uma surpresa. O cérebro não consegue prever,", "label": "surpresa!",
+     "visual": {"bg": "laranja", "els": [
+       {"p": "kid", "a": {"s": 1.35, "mood": "wow", "who": "girl"}, "x": 420, "y": 990, "anim": ["pop", "shake"]},
+       {"p": "exclaim", "a": {"s": 0.9}, "x": 800, "y": 700, "anim": ["stamp"], "d": 0.9}]}},
+    {"text": "e o corpo reage com tudo: riso, arrepio e aquela vontade de fugir.", "label": "o corpo reage",
+     "visual": {"bg": "rosa", "els": [
+       {"p": "kid", "a": {"s": 1.35, "mood": "laugh", "who": "girl", "arms": "up"}, "x": 540, "y": 990, "anim": ["pop", "shake"]},
+       {"p": "feather", "a": {"s": 0.6}, "x": 840, "y": 1000, "anim": ["slide_r", "sway"], "d": 0.6}]}},
+    {"text": "Cientistas testaram isso com um robô que fazia cócegas na pessoa, controlado por ela mesma.", "label": "o teste do robô",
+     "visual": {"bg": "agua", "els": [
+       {"p": "phone", "a": {"s": 0.9}, "x": 760, "y": 900, "anim": ["pop", "sway"]},
+       {"p": "kid", "a": {"s": 1.2, "mood": "neutral", "who": "boy", "arms": "point"}, "x": 320, "y": 1025, "d": 0.4}]}},
+    {"text": "Quando o robô tinha um pequeno atraso, as cócegas voltavam a funcionar!", "label": "com atraso, funciona!",
+     "visual": {"bg": "amarelo", "els": [
+       {"p": "clock", "a": {"s": 0.9, "h": 12, "m": 5}, "x": 780, "y": 760},
+       {"p": "kid", "a": {"s": 1.2, "mood": "laugh", "who": "boy"}, "x": 320, "y": 1025, "anim": ["pop", "squash"], "d": 0.8}]}},
+    {"text": "Porque aí o cérebro já não conseguia prever direito.", "label": "o cérebro se confunde",
+     "visual": {"bg": "lilas", "ground": "none", "els": [
+       {"p": "brain", "a": {"s": 1.3, "mood": "worried"}, "x": 540, "y": 900, "anim": ["pop", "shake"]},
+       {"p": "question", "a": {"s": 0.8}, "x": 830, "y": 620, "anim": ["pop", "sway"], "d": 0.6}]}},
+    {"text": "E sabia que os ratos também sentem cócegas? E eles riem!", "label": "ratos riem!",
+     "visual": {"bg": "verde", "els": [
+       {"p": "mouse", "a": {"s": 1.3, "mood": "laugh"}, "x": 540, "y": 1110, "anim": ["pop", "squash"]},
+       {"p": "feather", "a": {"s": 0.6}, "x": 260, "y": 760, "anim": ["slide_l", "sway"], "d": 0.8}]}},
+    {"text": "Só que o risinho deles é tão agudo, que a gente não consegue ouvir sem aparelhos.", "label": "um riso que não se ouve",
+     "visual": {"bg": "azul", "els": [
+       {"p": "mouse", "a": {"s": 1.0, "mood": "laugh"}, "x": 300, "y": 1150},
+       {"p": "kid", "a": {"s": 1.15, "mood": "wow", "who": "girl"}, "x": 790, "y": 1035, "d": 0.6},
+       {"p": "question", "a": {"s": 0.7}, "x": 820, "y": 640, "anim": ["pop", "sway"], "d": 1.2}]}},
+    {"text": "Marca aqui aquele amigo que morre de cócegas!", "label": "marca o amigo!",
+     "visual": {"bg": "rosa", "ground": "none", "els": [
+       {"p": "phone", "a": {"s": 1.2}, "x": 640, "y": 880, "anim": ["pop", "sway"]},
+       {"p": "kid", "a": {"s": 1.15, "mood": "laugh", "who": "boy", "arms": "up"}, "x": 280, "y": 1060, "d": 0.3},
+       {"p": "feather", "a": {"s": 0.5}, "x": 900, "y": 1180, "anim": ["pop", "sway"], "d": 0.6}]}}
+  ]
+}

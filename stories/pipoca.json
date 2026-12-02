@@ -1,0 +1,73 @@
+{
+  "title": "Por que o milho vira pipoca?",
+  "voice": "pm_alex", "speed": 1.05, "style": "hand",
+  "scenes": [
+    {"text": "Como um grãozinho duro de milho vira essa nuvem branquinha de pipoca?", "headline": "COMO O MILHO\nVIRA PIPOCA?",
+     "visual": {"bg": "laranja", "els": [
+       {"p": "kernel", "a": {"s": 1.0, "mood": "happy"}, "x": 300, "y": 1080},
+       {"p": "popcorn", "a": {"s": 1.3, "mood": "happy_closed"}, "x": 760, "y": 1020, "d": 0.6},
+       {"p": "question", "a": {"s": 0.8}, "x": 540, "y": 700, "anim": ["pop", "sway"], "d": 1.0}]}},
+    {"text": "O segredo é uma gotinha de água escondida dentro do grão.", "label": "água escondida",
+     "visual": {"bg": "amarelo", "ground": "none", "els": [
+       {"p": "kernel", "a": {"s": 1.6, "mood": "happy"}, "x": 480, "y": 900},
+       {"p": "drop", "a": {"s": 0.45, "mood": "happy"}, "x": 830, "y": 1060, "anim": ["pop", "bob"], "d": 0.8}]}},
+    {"text": "E esse grão tem uma casca super dura, que não deixa nada escapar.", "label": "casca blindada",
+     "visual": {"bg": "areia", "ground": "none", "els": [
+       {"p": "kernel", "a": {"s": 1.6, "mood": "happy_closed"}, "x": 540, "y": 900, "anim": ["pop", "pulse"]},
+       {"p": "check", "a": {"s": 0.9}, "x": 840, "y": 620, "anim": ["stamp"], "d": 1.0}]}},
+    {"text": "Quando você coloca o milho na panela quente,", "label": "panela no fogo",
+     "visual": {"bg": "laranja", "ground": "none", "els": [
+       {"p": "pot", "a": {"s": 1.4}, "x": 540, "y": 1070},
+       {"p": "kernel", "a": {"s": 0.45, "mood": "happy"}, "x": 450, "y": 900, "anim": ["pop", "bob"], "d": 0.5},
+       {"p": "kernel", "a": {"s": 0.45, "mood": "wow"}, "x": 620, "y": 910, "anim": ["pop", "bob"], "d": 0.7}]}},
+    {"text": "a água lá dentro esquenta até virar vapor.", "label": "água vira vapor",
+     "visual": {"bg": "rosa", "ground": "none", "els": [
+       {"p": "kernel", "a": {"s": 1.4, "mood": "worried"}, "x": 540, "y": 960, "anim": ["pop", "shake"]},
+       {"p": "steam", "a": {"s": 1.0}, "x": 340, "y": 760, "anim": ["rise_loop"]},
+       {"p": "steam", "a": {"s": 1.0}, "x": 740, "y": 780, "anim": ["rise_loop"], "d": 0.6}]}},
+    {"text": "Só que o vapor ocupa muito mais espaço que a água, e não tem pra onde ir.", "label": "não tem saída!",
+     "visual": {"bg": "roxo", "ground": "none", "els": [
+       {"p": "kernel", "a": {"s": 1.5, "mood": "worried"}, "x": 540, "y": 920, "anim": ["pop", "pulse"]},
+       {"p": "xmark", "a": {"s": 0.9}, "x": 840, "y": 640, "anim": ["stamp"], "d": 1.4}]}},
+    {"text": "A pressão lá dentro fica gigante, umas nove vezes maior que a do ar.", "label": "pressão gigante",
+     "visual": {"bg": "laranja", "ground": "none", "els": [
+       {"p": "kernel", "a": {"s": 1.6, "mood": "wow"}, "x": 540, "y": 920, "anim": ["pop", "shake", "pulse"]},
+       {"p": "thermometer", "a": {"s": 0.8, "level": 0.95}, "x": 870, "y": 980, "d": 0.6},
+       {"p": "exclaim", "a": {"s": 0.8}, "x": 240, "y": 640, "anim": ["stamp"], "d": 1.2}]}},
+    {"text": "Quando chega perto de cento e oitenta graus, a casca não aguenta mais,", "label": "uns 180 graus",
+     "visual": {"bg": "rosa", "ground": "none", "els": [
+       {"p": "thermometer", "a": {"s": 1.1, "level": 0.95}, "x": 360, "y": 900},
+       {"p": "badge", "a": {"text": "180°C", "color": "#d9534f", "s": 1.1, "font": 80}, "x": 760, "y": 820, "anim": ["stamp"], "d": 0.7}]}},
+    {"text": "e o grão explode!", "label": "pop!",
+     "visual": {"bg": "amarelo", "ground": "none", "els": [
+       {"p": "bigtext", "a": {"s": 1.6, "text": "POP!", "color": "#f2b33d"}, "x": 540, "y": 650, "anim": ["stamp", "pulse"]},
+       {"p": "popcorn", "a": {"s": 1.5, "mood": "wow"}, "x": 540, "y": 1050, "anim": ["pop", "bob"], "d": 0.2}]}},
+    {"text": "O amido de dentro, que estava mole por causa do calor, se espalha e esfria rapidinho.", "label": "amido vira espuma",
+     "visual": {"bg": "azul", "ground": "none", "els": [
+       {"p": "popcorn", "a": {"s": 1.5, "mood": "happy"}, "x": 540, "y": 950, "anim": ["pop", "pulse"]},
+       {"p": "star", "a": {"s": 0.6}, "x": 240, "y": 640, "anim": ["pop", "spin_slow"], "d": 0.7}]}},
+    {"text": "Ele vira uma espuma crocante. E o grão fica até quarenta vezes maior!", "label": "até 40x maior",
+     "visual": {"bg": "verde", "ground": "none", "els": [
+       {"p": "kernel", "a": {"s": 0.5, "mood": "wow"}, "x": 250, "y": 1100},
+       {"p": "popcorn", "a": {"s": 1.6, "mood": "happy_closed"}, "x": 680, "y": 920, "anim": ["pop", "bob"], "d": 0.6},
+       {"p": "badge", "a": {"text": "40x", "color": "#6b93c9", "s": 1.0, "font": 80}, "x": 260, "y": 720, "anim": ["stamp"], "d": 1.4}]}},
+    {"text": "E aquele barulhinho de pop? Não é a casca quebrando. É o vapor escapando de uma vez!", "label": "o pop é o vapor",
+     "visual": {"bg": "lilas", "ground": "none", "els": [
+       {"p": "popcorn", "a": {"s": 1.3, "mood": "laugh"}, "x": 480, "y": 980},
+       {"p": "steam", "a": {"s": 1.0}, "x": 820, "y": 860, "anim": ["rise_loop"], "d": 0.6},
+       {"p": "bubble", "a": {"s": 0.9, "text": "POP!"}, "x": 790, "y": 600, "anim": ["pop", "bob"], "d": 1.2}]}},
+    {"text": "E sabe aqueles grãos que sobram no fundo da panela, sem estourar?", "label": "os piruás",
+     "visual": {"bg": "laranja", "ground": "none", "els": [
+       {"p": "pot", "a": {"s": 1.3}, "x": 540, "y": 1080},
+       {"p": "kernel", "a": {"s": 0.5, "mood": "sad"}, "x": 540, "y": 900, "anim": ["pop", "bob"], "d": 0.6}]}},
+    {"text": "Eles tinham uma rachadura na casca, ou pouca água. O vapor escapou, e a pressão nunca chegou.", "label": "casca rachada",
+     "visual": {"bg": "rosa", "ground": "none", "els": [
+       {"p": "kernel", "a": {"s": 1.5, "mood": "sad"}, "x": 480, "y": 950},
+       {"p": "steam", "a": {"s": 0.9}, "x": 760, "y": 800, "anim": ["rise_loop"], "d": 0.4},
+       {"p": "xmark", "a": {"s": 0.8}, "x": 830, "y": 1150, "anim": ["stamp"], "d": 1.4}]}},
+    {"text": "Manda pra quem não vive sem pipoca no fim de semana!", "label": "manda pro amigo!",
+     "visual": {"bg": "amarelo", "ground": "none", "els": [
+       {"p": "phone", "a": {"s": 1.2}, "x": 640, "y": 880, "anim": ["pop", "sway"]},
+       {"p": "popcorn", "a": {"s": 1.0, "mood": "happy_closed"}, "x": 290, "y": 1060, "anim": ["pop", "bob"], "d": 0.3}]}}
+  ]
+}

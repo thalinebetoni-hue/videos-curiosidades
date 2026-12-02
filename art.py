@@ -388,7 +388,8 @@ def registry():
              xmark=ah.xmark, magnifier=ah.magnifier, brain=ah.brain, thermometer=ah.thermometer, dog=ah.dog,
              zzz=ah.zzz, bulb=ah.bulb, clock=ah.clock, baby=ah.baby, bubble=ah.bubble, bigtext=ah.bigtext,
              heart=ah.heart2, bed=ah.bed, moon=ah.moon, star=ah.star, cat=ah.cat, onion=ah.onion, knife=ah.knife,
-             eye=ah.eye, gas=ah.gas, fridge=ah.fridge, ear=ah.ear, window=ah.window, trophy=ah.trophy)
+             eye=ah.eye, gas=ah.gas, fridge=ah.fridge, ear=ah.ear, window=ah.window, trophy=ah.trophy,
+             lungs=ah.lungs, feather=ah.feather, kernel=ah.kernel, popcorn=ah.popcorn, pot=ah.pot, mouse=ah.mouse)
     return r
 
 

@@ -24,7 +24,7 @@ Peanuts-like kids. Voice `pm_alex`, speed 1.08. Target 60-70 s (~200-230 words, 
 - One idea per scene, 1 sentence, new visual every 2-5 s. `label` = short key phrase pill (optional).
 - Facts must be true; hedge theories ("uma das teorias"). Add safety notes when relevant.
 - Last scene: CTA ("Manda pra...", "Comenta aí...").
-- Topics already done: mar salgado, mel, bocejo.
+- Topics already done: mar salgado, mel, bocejo, cebola, gato, soluço, cócegas, pipoca.
 
 ## Scene spec (`visual` object)
 `{"bg": azul|rosa|roxo|verde|laranja|amarelo|noite|agua|lilas|areia|#hex, "ground": floor|grass|sea|none,
@@ -32,7 +32,7 @@ Peanuts-like kids. Voice `pm_alex`, speed 1.08. Target 60-70 s (~200-230 words, 
 Canvas 1080x1920. Pill at y≈300, headline y 250-375, art zone y 420-1320, ground line y=1330,
 caption y=1530. (x,y) = drawing origin. Kid feet: y ≈ 1330 - 255*s (s=1.3 -> y 1000).
 
-Props (`a` args, all take `s` scale):
+Props (`a` args, all take `s` scale) — also: cat(mood,pose=sit|spread,color), onion(mood,half), knife, eye(tears), gas(color), fridge, ear, window, trophy, lungs(mood), feather, kernel(mood), popcorn(mood), pot, mouse(mood). Extra mood: laugh.
 kid(mood, who=boy|girl, arms=down|up|point, shirt, pants) · honey(mood, crystals) · bee · pyramid ·
 microbe(mood,color) · xmark · check · magnifier · brain(mood,color) · thermometer(level 0-1,color) ·
 dog(mood) · zzz · bulb · clock(h,m) · baby(mood) · bubble(text) · bigtext(text,color) · heart · bed ·
